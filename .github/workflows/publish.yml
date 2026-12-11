@@ -1,0 +1,26 @@
+name: Publish Package to npmjs
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  id-token: write # Required for OIDC
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      # Uses the pnpm version from `packageManager` in package.json
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "26.x"
+          registry-url: "https://registry.npmjs.org"
+      - run: pnpm install-test --frozen-lockfile
+      # Builds through the prepublishOnly script
+      - run: pnpm publish --access public --no-git-checks

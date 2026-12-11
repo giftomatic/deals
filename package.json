@@ -2,6 +2,10 @@
   "name": "@giftomatic/deals",
   "version": "0.1.0",
   "description": "Web component that embeds Giftomatic Spotlight Deals",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/giftomatic/deals.git"
+  },
   "type": "module",
   "main": "dist/giftomatic-deals.esm.js",
   "types": "dist/types/src/main.d.ts",
@@ -31,7 +35,7 @@
     "spotlight deals"
   ],
   "author": "Giftomatic",
-  "license": "ISC",
+  "license": "MIT",
   "packageManager": "pnpm@12.29.0",
   "devDependencies": {
     "@types/node": "^26.6.11",

@@ -1,13 +1,15 @@
 # Giftomatic Spotlight Deals
 
-Web component that embeds the Giftomatic Spotlight Deals.
+[![NPM Version](https://img.shields.io/npm/v/%40giftomatic%2Fdeals)](https://www.npmjs.com/package/@giftomatic/deals)
+[![test](https://github.com/giftomatic/deals/actions/workflows/test.yml/badge.svg)](https://github.com/giftomatic/deals/actions/workflows/test.yml)
+[![Bundle size](https://img.shields.io/bundlephobia/minzip/%40giftomatic%2Fdeals)](https://bundlephobia.com/package/@giftomatic/deals)
+[![License](https://img.shields.io/npm/l/%40giftomatic%2Fdeals)](LICENSE)
+
+<p align="center">
+<strong>Web component that embeds the Giftomatic Spotlight Deals.</strong>
+</p>
 
 It defines the element: `<giftomatic-deals>`.
-
-| Attribute  | Description                                                               |
-| ---------- | ------------------------------------------------------------------------- |
-| `dataset`  | The dataset to show the deals for                                         |
-| `endpoint` | URL of the Giftomatic service to embed, e.g. `https://www..giftomatic.io` |
 
 ## Plain HTML (CDN)
 
@@ -25,7 +27,29 @@ npm add @giftomatic/deals
 
 ```js
 import "@giftomatic/deals";
+
+// example react component
+export function Deals() {
+  return <giftomatic-deals dataset="GIFTOMATIC"></giftomatic-deals>;
+}
 ```
+
+or directly in HTML (e.g. when using Vite):
+
+```html
+<script type="module">
+  import "@giftomatic/deals";
+</script>
+
+<giftomatic-deals dataset="GIFTOMATIC"></giftomatic-deals>
+```
+
+## Options
+
+| Attribute  | Description                                                               |
+| ---------- | ------------------------------------------------------------------------- |
+| `dataset`  | The dataset to show the deals for                                         |
+| `endpoint` | URL of the Giftomatic service to embed, e.g. `https://www..giftomatic.io` |
 
 ## Development
 

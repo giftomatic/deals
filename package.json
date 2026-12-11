@@ -1,0 +1,45 @@
+{
+  "name": "@giftomatic/deals",
+  "version": "0.1.0",
+  "description": "Web component that embeds Giftomatic Spotlight Deals",
+  "type": "module",
+  "main": "dist/giftomatic-deals.esm.js",
+  "types": "dist/types/src/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/src/main.d.ts",
+      "default": "./dist/giftomatic-deals.esm.js"
+    },
+    "./browser": "./dist/giftomatic-deals.browser.js"
+  },
+  "jsdelivr": "dist/giftomatic-deals.browser.js",
+  "unpkg": "dist/giftomatic-deals.browser.js",
+  "files": [
+    "dist/giftomatic-deals.esm.js",
+    "dist/giftomatic-deals.browser.js",
+    "dist/types/src/main.d.ts"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc",
+    "prepublishOnly": "pnpm build",
+    "test": "vitest",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "giftomatic",
+    "spotlight deals"
+  ],
+  "author": "Giftomatic",
+  "license": "ISC",
+  "packageManager": "pnpm@12.29.0",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "happy-dom": "^21.0.4",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

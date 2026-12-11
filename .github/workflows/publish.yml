@@ -23,4 +23,4 @@ jobs:
           registry-url: "https://registry.npmjs.org"
       - run: pnpm install-test --frozen-lockfile
       # This builds and publishes the package to the npmjs registry, but needs a manual "approve" once uploaded.
-      - run: pnpm stage publish --no-git-checks
+      - run: pnpm stage publish --no-git-checks --provenance

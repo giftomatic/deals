@@ -7,9 +7,9 @@ declare global {
   }
 }
 
-// The npm package is served as-is from a CDN, so unlike the giftomatic-main
-// bundle the URL can't be replaced at serve time. The default is fixed at
-// build time, and a page can override it per element or globally.
+// The default endpoint could be overridden at built time with the
+// GIFTOMATIC_DEALS_ENDPOINT environment variable, which is exposed on
+// import.meta.env.
 const DEFAULT_ENDPOINT =
   import.meta.env.GIFTOMATIC_DEALS_ENDPOINT ?? "https://www.giftomatic.io";
 
